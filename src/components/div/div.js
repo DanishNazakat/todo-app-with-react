@@ -1,7 +1,7 @@
 import React from 'react'
 
-export default function Div() {
+export default function Div(Value) {
   return (
-    <div>Div</div>
+    <div>{Value}</div>
   )
 }

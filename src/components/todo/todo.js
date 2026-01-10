@@ -30,6 +30,7 @@
 
 
 import React, { useState } from 'react';
+import Div from '../div/div';
 
 function Todo() {
   const [inputValue, setInputValue] = useState('');
@@ -67,14 +68,16 @@ function Todo() {
 
      <div className="div-container">
         {/* Map over the divs state to render each div */}
-        {divs.map((divId, index) => (
-          <div key={divId} className="dynamic-div" style={{ border: '1px solid black', padding: '10px', margin: '5px' }}>
-            {/* Displaying index and ID for demonstration */}
-            {set}
-          </div>
-        ))}
+        {divs.map((divId, index) => {
+          return (
+            <div key={divId} className="dynamic-div" style={{ border: '1px solid black', padding: '10px', margin: '5px' }}>
+              {/* Displaying index and ID for demonstration */}
+              {/* {set} */}
+            </div>
+          );
+        })}
       </div>
-        
+        {/* <Div value={"danish"}</Div> */}
     </div>
   );
 }
